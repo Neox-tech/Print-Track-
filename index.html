@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1a2b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>متابعة المكينات</title>
+<style>
+:root{color-scheme:light;--bg:#edf1f6;--cd:#fff;--tx:#0e1a2b;--mu:#586a80;--bd:#d6dee9;--ink:#0e1a2b;--c:#0090cc;--m:#d6247c;--y:#f2b800;--ok:#12803d;--wa:#b45309;--er:#c62828;--bar:#e1e8f1;--in:#f5f8fc}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0a1019;--cd:#142030;--tx:#e8eef6;--mu:#93a4b8;--bd:#25354a;--ink:#070d15;--c:#38bdf8;--m:#f472b6;--ok:#4ade80;--wa:#fbbf24;--er:#f87171;--bar:#22324a;--in:#0e1826}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 "Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;padding-bottom:calc(78px + env(safe-area-inset-bottom,0px))}
+header{background:var(--ink);color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) 16px 14px;position:relative}
+header h1{margin:0;font-size:1.25rem;font-weight:700}header p{margin:2px 0 0;font-size:.85rem;opacity:.7}
+header:after{content:"";position:absolute;inset:auto 0 0 0;height:5px;background:linear-gradient(90deg,#00a8e8 0 25%,#e0267f 25% 50%,#f5c400 50% 75%,#3b4658 75%)}
+main{max-width:640px;margin:0 auto;padding:14px 14px 8px}
+h2{font-size:1.05rem;margin:22px 4px 8px;display:flex;align-items:center;gap:8px}
+h2 small{font-weight:400;color:var(--mu);font-size:.85rem}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.st div{background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:10px 6px;text-align:center}
+.st b{display:block;font-size:1.4rem;font-variant-numeric:tabular-nums}.st span{font-size:.78rem;color:var(--mu)}
+.mh{display:flex;align-items:center;gap:8px;margin:20px 4px 6px;font-weight:700}
+.mh i{width:12px;height:12px;border-radius:50%;background:var(--mc)}
+.c{--mc:var(--mu);background:var(--cd);border:1px solid var(--bd);border-inline-start:6px solid var(--mc);border-radius:14px;padding:12px 14px;margin:8px 0}
+.c.mj{--mc:var(--c)}.c.mx{--mc:var(--m)}
+.em{color:var(--mu);border-style:dashed;border-inline-start-width:1px;text-align:center}
+.r{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.m{color:var(--mu);font-size:.86rem}
+.b{font-size:.78rem;padding:2px 10px;border-radius:99px;font-weight:600;background:var(--in);border:1px solid var(--bd)}
+.b.run{color:var(--c)}.b.part{color:var(--wa)}.b.done{color:var(--ok)}.b.wait{color:var(--mu)}
+.hero{display:flex;align-items:baseline;gap:8px;margin:8px 0 2px}
+.hero b{font-size:2.3rem;line-height:1;font-variant-numeric:tabular-nums}.hero span{color:var(--mu);font-size:.9rem}
+.bar{height:12px;background:var(--bar);border-radius:7px;overflow:hidden;margin:8px 0 6px}.bar i{display:block;height:100%;background:var(--mc);border-radius:7px}
+.a{margin-top:10px;gap:6px}.a input{flex:1;min-width:0}
+.q{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}.q button{padding:6px 12px;min-height:36px;font-size:.88rem}
+input,select,button,textarea{font:inherit;color:var(--tx);background:var(--in);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;min-height:46px;width:auto}
+input,select{width:100%}
+button{background:var(--ink);color:#fff;border:0;font-weight:600;cursor:pointer}
+@media(prefers-color-scheme:dark){button{background:var(--c);color:#04121c}}
+button.g{background:transparent;color:var(--tx);border:1px solid var(--bd)}button.d{background:var(--er);color:#fff}
+button:active{transform:scale(.98)}
+:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.f .w{grid-column:1/-1}
+.f label{display:flex;flex-direction:column;font-size:.82rem;color:var(--mu);gap:4px}.f button{width:100%}
+details>summary{cursor:pointer;color:var(--mu);font-size:.88rem;padding:6px 0;list-style:none}
+details.c>summary{color:var(--tx);font-size:1rem;font-weight:700}
+nav{position:fixed;inset:auto 0 0 0;background:var(--cd);border-top:1px solid var(--bd);display:flex;gap:4px;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;background:transparent;color:var(--mu);min-height:52px;border-radius:12px;font-size:.88rem}
+nav button.on{background:var(--ink);color:#fff}
+@media(prefers-color-scheme:dark){nav button.on{background:var(--c);color:#04121c}}
+#t{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));inset-inline:14px;margin:auto;max-width:420px;background:var(--tx);color:var(--bg);padding:11px 16px;border-radius:12px;display:none;z-index:9;text-align:center;font-weight:600}
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sum .c{text-align:center;border-inline-start-width:1px}.sum b{font-size:1.6rem;display:block}
+textarea{width:100%;min-height:140px;direction:ltr;font:13px monospace}
+</style></head><body>
+<header><h1>متابعة المكينات</h1><p id="dt0"></p></header>
+<div id="t"></div><main id="v"></main>
+<nav><button data-t="h">الرئيسية</button><button data-t="j">الطلبيات</button><button data-t="o">الساعات</button><button data-t="d">بيانات</button></nav>
+<script>
+const MC=["Jetrion 4900","Xeikon 3030"],LB={done:"منتهية",run:"قيد الطباعة",part:"متوقفة جزئيا",wait:"في الانتظار"};
+let S={jobs:[],ot:[]},tab="h",flt={m:"",s:"",q:""},dk=0;
+try{S=JSON.parse(localStorage.getItem("pt")||"null")||S}catch(e){}
+const save=()=>{try{localStorage.setItem("pt",JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s),V=$("#v");
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pr=j=>j.logs.reduce((a,l)=>a+l.n,0),sf=(q,j)=>(q*j.w*j.h/1e6).toFixed(2);
+const st=j=>pr(j)>=j.qty?"done":j.run?"run":pr(j)>0?"part":"wait";
+const J=k=>S.jobs.find(j=>j.k==k),today=()=>new Date().toISOString().slice(0,10);
+function toast(m){const t=$("#t");t.textContent=m;t.style.display="block";clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display="none",2600)}
+function card(j){const p=pr(j),rem=Math.max(0,j.qty-p),pc=Math.min(100,Math.round(p/j.qty*100)),s=st(j);
+return `<div class="c ${j.machine==MC[0]?"mj":"mx"}"><div class="r"><b>#${esc(j.id)} ${esc(j.client)}</b><span class="b ${s}">${LB[s]}</span></div>
+<div class="m">${esc(j.brand)} - ${esc(j.product)}</div>
+<div class="hero"><b>${rem}</b><span>متبقي من ${j.qty} (${sf(rem,j)} م²)</span></div>
+<div class="bar"><i style="width:${pc}%"></i></div>
+<div class="m">طُبع ${p} (${pc}%) - ${esc(j.machine)} - ${esc(j.support)} - لايز ${esc(j.laize)} - ${j.w}×${j.h} مم - تسليم ${esc(j.date)||"-"}</div>`+
+(s=="done"?"":`<div class="r a"><input type="number" min="1" inputmode="numeric" id="n${j.k}" placeholder="الكمية المطبوعة"><button onclick="lg(${j.k})">سجّل</button><button class="g" onclick="tg(${j.k})">${j.run?"أوقف":"ابدأ"}</button></div>
+<div class="q"><button class="g" onclick="qa(${j.k},100)">+100</button><button class="g" onclick="qa(${j.k},500)">+500</button><button class="g" onclick="qa(${j.k},1000)">+1000</button><button class="g" onclick="qa(${j.k},${rem},1)">الباقي كله</button></div>`)+
+`<details><summary>السجل (${j.logs.length})</summary>${j.logs.map(l=>`<div class="m">${esc(l.t)}: ${l.n}</div>`).join("")}<button class="g" style="margin-top:8px" onclick="dl(${j.k})">${dk==j.k?"اضغط للتأكيد":"حذف الطلبية"}</button></details></div>`}
+function qa(k,n,set){const i=$("#n"+k),rem=J(k).qty-pr(J(k));i.value=Math.min(rem,set?n:(+i.value||0)+n)}
+function lg(k){const j=J(k),n=parseInt($("#n"+k).value);if(!n||n<1)return toast("اكتب الكمية المطبوعة");
+const rem=j.qty-pr(j);if(n>rem)return toast("الكمية أكبر من المتبقي ("+rem+")");
+j.logs.push({n,t:new Date().toLocaleString("fr-FR",{dateStyle:"short",timeStyle:"short"})});if(pr(j)>=j.qty)j.run=false;save();toast("تم التسجيل. المتبقي "+(rem-n));R()}
+function tg(k){const j=J(k);if(!j.run)S.jobs.forEach(x=>{if(x.machine==j.machine)x.run=false});j.run=!j.run;save();R()}
+function dl(k){if(dk!=k){dk=k;return R()}S.jobs=S.jobs.filter(j=>j.k!=k);dk=0;save();R()}
+function addJob(){const g=i=>$("#"+i).value.trim();
+const j={k:Date.now(),id:g("fid"),client:g("fcl"),brand:g("fbr"),product:g("fpr"),qty:parseInt(g("fq")),date:g("fd"),laize:g("fl"),support:g("fs"),w:parseFloat(g("fw"))||0,h:parseFloat(g("fh"))||0,machine:g("fm"),run:false,logs:[]};
+if(!j.id||!j.qty)return toast("رقم الطلبية والكمية مطلوبان");S.jobs.unshift(j);save();toast("تمت إضافة الطلبية");R()}
+function form(){return `<details class="c"><summary>+ طلبية جديدة</summary><div class="f">
+<label>رقم الطلبية<input id="fid" inputmode="numeric"></label><label>الزبون<input id="fcl"></label>
+<label>العلامة<input id="fbr"></label><label>المنتج<input id="fpr"></label>
+<label>الكمية<input id="fq" type="number" inputmode="numeric"></label><label>تاريخ التسليم<input id="fd" type="date"></label>
+<label>اللايز<input id="fl"></label><label>الخامة<input id="fs" placeholder="Polypropylène Blanc"></label>
+<label>العرض مم<input id="fw" type="number" inputmode="decimal"></label><label>الارتفاع مم<input id="fh" type="number" inputmode="decimal"></label>
+<label class="w">المكينة<select id="fm">${MC.map(m=>`<option>${m}</option>`).join("")}</select></label>
+<button class="w" onclick="addJob()">حفظ الطلبية</button></div></details>`}
+const dur=o=>((o.e.split(":")[0]*60+ +o.e.split(":")[1])-(o.s.split(":")[0]*60+ +o.s.split(":")[1])+1440)%1440;
+const fm=m=>Math.floor(m/60)+"س "+String(m%60).padStart(2,"0")+"د";
+function wkm(){const d=new Date(),mon=new Date(d);mon.setDate(d.getDate()-((d.getDay()+6)%7));const ws=mon.toISOString().slice(0,10);return[S.ot.filter(o=>o.d>=ws).reduce((a,o)=>a+dur(o),0),S.ot.filter(o=>o.d.slice(0,7)==today().slice(0,7)).reduce((a,o)=>a+dur(o),0)]}
+function home(){const pt=S.jobs.filter(j=>st(j)=="part"),w=S.jobs.filter(j=>st(j)=="wait").sort((a,b)=>(a.date||"9").localeCompare(b.date||"9"));
+let h=`<div class="st"><div><b>${pt.length}</b><span>ناقصة</span></div><div><b>${w.length}</b><span>في الانتظار</span></div><div><b>${fm(wkm()[0])}</b><span>إضافي الأسبوع</span></div></div>`;
+MC.forEach((m,i)=>{const r=S.jobs.filter(j=>j.machine==m&&st(j)=="run");h+=`<div class="mh" style="--mc:var(${i?"--m":"--c"})"><i></i>${m}</div>`+(r.map(card).join("")||`<div class="c em">لا توجد طلبية قيد الطباعة</div>`)});
+h+=`<h2>طلبيات ناقصة <small>(${pt.length})</small></h2>`+(pt.map(card).join("")||`<div class="c em">لا توجد طلبيات ناقصة</div>`);
+return h+`<h2>الأقرب تسليما <small>(${w.length})</small></h2>`+(w.slice(0,5).map(card).join("")||`<div class="c em">لا شيء في الانتظار</div>`)}
+function jobs(){const L=S.jobs.filter(j=>(!flt.m||j.machine==flt.m)&&(!flt.s||st(j)==flt.s)&&(!flt.q||(j.id+j.client+j.brand+j.product).toLowerCase().includes(flt.q.toLowerCase())));
+return form()+`<div class="f"><select onchange="flt.m=this.value;R()"><option value="">كل المكينات</option>${MC.map(m=>`<option ${flt.m==m?"selected":""}>${m}</option>`).join("")}</select>
+<select onchange="flt.s=this.value;R()"><option value="">كل الحالات</option>${Object.keys(LB).map(s=>`<option value="${s}" ${flt.s==s?"selected":""}>${LB[s]}</option>`).join("")}</select>
+<input class="w" id="q" placeholder="بحث: رقم، زبون، علامة، منتج" value="${esc(flt.q)}" oninput="flt.q=this.value;sq()"></div>${L.map(card).join("")||`<div class="c em">لا توجد طلبيات</div>`}`}
+function sq(){const p=$("#q").selectionStart;R();const q=$("#q");q.focus();q.setSelectionRange(p,p)}
+function ot(){const[wk,mo]=wkm();
+return `<div class="sum" style="margin-top:4px"><div class="c"><b>${fm(wk)}</b><span class="m">هذا الأسبوع</span></div><div class="c"><b>${fm(mo)}</b><span class="m">هذا الشهر</span></div></div>
+<details class="c" open><summary>+ ساعات إضافية</summary><div class="f"><label>التاريخ<input id="od" type="date" value="${today()}"></label><label>المكينة<select id="om"><option>الكل</option>${MC.map(m=>`<option>${m}</option>`).join("")}</select></label>
+<label>من<input id="os" type="time"></label><label>إلى<input id="oe" type="time"></label>
+<label class="w">السبب (اختياري)<input id="on"></label><button class="w" onclick="addOt()">سجّل</button></div></details>`+
+S.ot.slice().sort((a,b)=>b.d.localeCompare(a.d)).map(o=>`<div class="c r"><span><b>${esc(o.d)}</b> - ${esc(o.s)} إلى ${esc(o.e)}<br><span class="m">${esc(o.m)} ${esc(o.n)}</span></span><span><b>${fm(dur(o))}</b> <button class="g" onclick="delOt(${o.k})">حذف</button></span></div>`).join("")}
+function addOt(){const o={k:Date.now(),d:$("#od").value,m:$("#om").value,s:$("#os").value,e:$("#oe").value,n:$("#on").value.trim()};if(!o.d||!o.s||!o.e)return toast("اكمل التاريخ ووقت البداية والنهاية");S.ot.push(o);save();toast("تم التسجيل");R()}
+function delOt(k){S.ot=S.ot.filter(o=>o.k!=k);save();R()}
+function data(){return `<div class="c" style="margin-top:4px"><p class="m">البيانات محفوظة في ذاكرة هذا الهاتف. انسخ نسخة احتياطية من حين لآخر.</p>
+<textarea id="dt" placeholder="الصق هنا نسخة احتياطية للاستيراد"></textarea><div class="f"><button onclick="cp('j')">نسخ احتياطي (JSON)</button><button class="g" onclick="cp('c')">نسخ الطلبيات (CSV)</button><button class="w d" onclick="im()">استيراد من المربع أعلاه</button></div></div>`}
+function cp(t){const x=t=="j"?JSON.stringify(S):"ID,Client,Marque,Produit,Quantite,Imprime,Reste,Date,Laize,Support,Dimension,Surface,Machine,Etat\n"+S.jobs.map(j=>[j.id,j.client,j.brand,j.product,j.qty,pr(j),j.qty-pr(j),j.date,j.laize,j.support,j.w+"x"+j.h,sf(j.qty,j),j.machine,LB[st(j)]].map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",")).join("\n");
+const a=$("#dt");a.value=x;a.select();try{navigator.clipboard.writeText(x).then(()=>toast("تم النسخ"),()=>toast("حدّد النص وانسخه يدويا"))}catch(e){toast("حدّد النص وانسخه يدويا")}}
+function im(){try{const o=JSON.parse($("#dt").value);if(!Array.isArray(o.jobs)||!Array.isArray(o.ot))throw 0;S=o;save();toast("تم الاستيراد");R()}catch(e){toast("النص غير صالح")}}
+function R(){$("#dt0").textContent=new Date().toLocaleDateString("ar-MA",{weekday:"long",day:"numeric",month:"long"});V.innerHTML={h:home,j:jobs,o:ot,d:data}[tab]();document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t==tab))}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;R();scrollTo(0,0)});
+R();
+try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
+try{if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js")}catch(e){}
+</script></body></html>
